@@ -19,5 +19,11 @@ Finally, you should start the synthesizer, which will cause it to start invoking
 
     synth.start();
 
+# Using UI Widgets
 
+MySynth comes with a variety of widgets to help build a UI for your synthesizer.
+
+# Using the App
+
+If you don't want to create your own app to contain your synthesizer, you can use the MySynth app to run it.  
 
