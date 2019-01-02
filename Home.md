@@ -8,7 +8,7 @@ You need to subclass the [AbstractInstrument](https://github.com/owingsbj/MySynt
 
 To control the synthesizer, use [MySynth](https://github.com/owingsbj/MySynth/blob/master/src/com/gallantrealm/mysynth/MySynth.java) class.  First you need to create the synthesizer:
 
-    MySynth synth = MySynth.create();
+    MySynth synth = MySynth.create(context);
 
 Next, you should provide an instance of your instrument to the synthesizer (so the synthesizer has something to play):
 
