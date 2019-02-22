@@ -19,3 +19,12 @@ Finally, you should start the synthesizer, which will cause it to start invoking
 
     synth.start();
 
+# Adding MIDI Support
+
+MIDI support is separate from the MySynth synthesizer.  You can initialize the MIDI support by creating an instance of MySynthMidi:
+
+    MySynthMidi midi = MySynthMidi.create(context, synth, preferAndroidMidi, new MySynthMidi.Callbacks() {
+       ...
+    });
+
+An instance of MySynthMidi.Callbacks is provided to handle attach and detach of Midi devices.
