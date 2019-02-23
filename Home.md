@@ -24,7 +24,18 @@ Finally, you should start the synthesizer, which will cause it to start invoking
 MIDI support is separate from the MySynth synthesizer.  You can initialize the MIDI support by creating an instance of MySynthMidi:
 
     MySynthMidi midi = MySynthMidi.create(context, synth, preferAndroidMidi, new MySynthMidi.Callbacks() {
-       ...
+        public void onDeviceAttached(final String deviceName) {
+        }
+        public void onDeviceDetached(final String deviceName) {
+        }
+        public void onControlChange(int control, int value) {
+        }
+        public void onProgramChange(final int programNum) {
+        }
+        public void onTimingClock() {
+        }
+        public void onSysex(byte[] data) {
+        }
     });
 
-An instance of MySynthMidi.Callbacks is provided to handle attach and detach of Midi devices.
+An instance of MySynthMidi.Callbacks is provided to handle special events on the Midi device, such as when the device is attached and detached, when a control (CC) changes value, or a new program (preset) is selected.
