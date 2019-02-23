@@ -38,4 +38,6 @@ MIDI support is separate from the MySynth synthesizer.  You can initialize the M
         }
     });
 
-An instance of MySynthMidi.Callbacks is provided to handle special events on the Midi device, such as when the device is attached and detached, when a control (CC) changes value, or a new program (preset) is selected.
+An instance of MySynthMidi.Callbacks is provided to handle special events on the Midi device, such as when the device is attached and detached, when a control (CC) changes value, or a new program (preset) is selected.  All of the other events are fed directly to the MySynth instance passed to MySynthMidi.create.
+
+The preferAndroidMidi indicates if Android MIDI should be used.  Since some devices don't work correctly with Android MIDI, a direct USB MIDI implementation is also part of MySynthMidi.  The direct USB implementation is fairly lenient, recognizing almost any MIDI controller.
